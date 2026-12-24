@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "api-badday"
+version = "0.1.0"
+description = "A local development proxy that deliberately injects API failures so you can test how your app copes."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.11"
+dependencies = []
+authors = [
+    {name = "api-badday contributors"}
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Software Development :: Testing",
+]
+
+[project.scripts]
+api-badday = "api_badday.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["api_badday*"]

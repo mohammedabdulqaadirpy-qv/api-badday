@@ -1,0 +1,6 @@
+{
+  "name": "api-badday",
+  "description": "Interactive workbench and local Python 3.11+ proxy CLI for testing API failure handling. Step 1: pass-through and rate-limit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
